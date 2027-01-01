@@ -1,0 +1,19 @@
+# direct — index du dossier des entrées directes (à lire en premier ; puis
+# les entrées par chemin direct). Le savoir qui ne passe pas par la capture
+# vit ici : inséré à la main, sans contenu type ; le premier passage donne
+# ses propriétés à l'entrée, la transformation la sert et la marque.
+# Les clés sont anglaises (convention machine) ; la prose est française.
+catalog: direct
+project: syntax
+repo: KortexY/syntax-data
+updated: '2027-01-01'
+schema:
+  slug: identifiant de l'entrée (== nom de base du fichier ou du dossier, sans extension)
+  path: chemin de l'entrée (direct/<slug>.md ou direct/<slug>/)
+  kind: file | folder — la structure de l'entrée ; la notion qui en résulte est toujours un seul fichier
+  merged: false — true dès que la transformation l'a servie (la fusion se consigne ici, jamais à l'entrée)
+entries:
+  - slug: it-langs
+    path: direct/it-langs/
+    kind: folder
+    merged: false

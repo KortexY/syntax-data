@@ -11,9 +11,11 @@ schema:
   slug: identifiant de l'entrée (== nom de base du fichier ou du dossier, sans extension)
   path: chemin de l'entrée (direct/<slug>.md ou direct/<slug>/)
   kind: file | folder — la structure de l'entrée ; la notion qui en résulte est toujours un seul fichier
-  merged: false — true dès que la transformation l'a servie (la fusion se consigne ici, jamais à l'entrée)
+  split: per-fiche — un dossier-corpus découpé en fiches, une entrée par fiche, une notion par fiche (le README du corpus le dit)
+  merged: false — true dès que la transformation l'a servie (la fusion se consigne ici, jamais à l'entrée ; un corpus découpé se marque par fiche, à l'index du corpus)
 entries:
   - slug: it-langs
     path: direct/it-langs/
     kind: folder
-    merged: false
+    split: per-fiche            # une fiche, une entrée — une notion par langage (direct/it-langs/README.md)
+    merged: false               # le corpus entier : true quand chaque fiche est servie — la fusion par fiche vit à l'index du corpus

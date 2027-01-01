@@ -1,0 +1,1735 @@
+# modules — index du catalogue (à lire en premier ; puis les notions
+# par chemin direct). Les agents essaient les extensions dans
+# l'ordre : _index.md, _index.yaml, _index.yml, _index.json.
+# Les clés sont anglaises (convention machine) ; la prose est française.
+catalog: modules
+repo: KortexY/syntax-data
+purpose: 'Une notion par langage du corpus : le questionnement du sujet — ce que l''étude doit couvrir,
+  les angles du dessein (la couverture, la classification, le socle). Les notions naissent du corpus it-langs
+  (brouillon) ; la première capture rouvrira leur questionnement.'
+generated: '2027-01-01'
+count: 212
+schema:
+  slug: identifiant de la notion (== nom de base du fichier, sans extension)
+  name: nom complet du langage
+  path: chemin de la notion (modules/notions/<slug>.md)
+  era: décennie d'apparition (pre-1950 ... 2020s)
+  status: active | maintained | dormant | historical | discontinued | esoteric
+  tag: résumé mémorable, une ligne
+  updated: date de dernière interrogation
+  valid-until: échéance de confiance — passée, la re-enquête rejoint la pile du pipeline
+stats:
+  eras:
+    pre-1950: 3
+    1950s: 6
+    1960s: 19
+    1970s: 21
+    1980s: 35
+    1990s: 36
+    2000s: 42
+    2010s: 42
+    2020s: 8
+  statuses:
+    active: 135
+    maintained: 31
+    dormant: 15
+    historical: 14
+    discontinued: 6
+    esoteric: 11
+notions:
+- slug: abap
+  name: ABAP
+  path: modules/notions/abap.md
+  era: 1980s
+  status: active
+  tag: the ERP language inside every SAP system
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: actionscript
+  name: ActionScript
+  path: modules/notions/actionscript.md
+  era: 1990s
+  status: discontinued
+  tag: the ECMAScript dialect of the Flash era
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: ada
+  name: Ada
+  path: modules/notions/ada.md
+  era: 1980s
+  status: active
+  tag: the safety-critical language named after the first programmer
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: agda
+  name: Agda
+  path: modules/notions/agda.md
+  era: 1990s
+  status: maintained
+  tag: dependent types as everyday programming (Chalmers)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: algol-60
+  name: ALGOL 60
+  path: modules/notions/algol-60.md
+  era: 1960s
+  status: historical
+  tag: 'the common ancestor: block structure and lexical scope (1960)'
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: algol-68
+  name: ALGOL 68
+  path: modules/notions/algol-68.md
+  era: 1960s
+  status: historical
+  tag: the beautiful monster that scared everyone into Pascal
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: apl
+  name: APL
+  path: modules/notions/apl.md
+  era: 1960s
+  status: active
+  tag: executable math with glyphs — ancestor of the array family
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: applescript
+  name: AppleScript
+  path: modules/notions/applescript.md
+  era: 1990s
+  status: maintained
+  tag: scripting your Mac in near-English (1993)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: arnoldc
+  name: ArnoldC
+  path: modules/notions/arnoldc.md
+  era: 2010s
+  status: esoteric
+  tag: one-liners as keywords — get to the compiler (2013)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: asciidoc
+  name: AsciiDoc
+  path: modules/notions/asciidoc.md
+  era: 2000s
+  status: active
+  tag: Markdown's face on DocBook's skeleton
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: assembly
+  name: Assembly Language (generic)
+  path: modules/notions/assembly.md
+  era: pre-1950
+  status: active
+  tag: the machine's own tongue, one dialect per CPU
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: autohotkey
+  name: AutoHotkey
+  path: modules/notions/autohotkey.md
+  era: 2000s
+  status: active
+  tag: Windows remade in hotkeys and scripts (2003)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: autoit
+  name: AutoIt
+  path: modules/notions/autoit.md
+  era: 1990s
+  status: active
+  tag: keystrokes and dialogs as language primitives (1999)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: awk
+  name: AWK
+  path: modules/notions/awk.md
+  era: 1970s
+  status: active
+  tag: pattern-action one-liners that still run the world's pipelines
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: b
+  name: B
+  path: modules/notions/b.md
+  era: 1960s
+  status: historical
+  tag: the immediate parent of C (1969)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: bash
+  name: Bash
+  path: modules/notions/bash.md
+  era: 1980s
+  status: active
+  tag: the shell that runs the world's servers (GNU, 1989)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: basic
+  name: BASIC
+  path: modules/notions/basic.md
+  era: 1960s
+  status: active
+  tag: the first language of millions of home programmers
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: bcpl
+  name: BCPL
+  path: modules/notions/bcpl.md
+  era: 1960s
+  status: dormant
+  tag: typeless grandfather of C, with the first curly braces
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: befunge
+  name: Befunge
+  path: modules/notions/befunge.md
+  era: 1990s
+  status: esoteric
+  tag: code laid out on a grid — the 2D esolang (1993)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: bend
+  name: Bend
+  path: modules/notions/bend.md
+  era: 2020s
+  status: active
+  tag: auto-parallel functional code via interaction nets (2023)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: bitcoin-script
+  name: Bitcoin Script
+  path: modules/notions/bitcoin-script.md
+  era: 2000s
+  status: active
+  tag: stack predicates guarding a trillion-dollar ledger (2009)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: bnf
+  name: Backus-Naur Form (BNF)
+  path: modules/notions/bnf.md
+  era: 1950s
+  status: active
+  tag: the notation that defines all other languages
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: bqn
+  name: BQN
+  path: modules/notions/bqn.md
+  era: 2020s
+  status: active
+  tag: the array language re-engineered for the 2020s
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: brainfuck
+  name: Brainfuck
+  path: modules/notions/brainfuck.md
+  era: 1990s
+  status: esoteric
+  tag: eight commands, one tape — the minimalism benchmark
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: c-sharp
+  name: C#
+  path: modules/notions/c-sharp.md
+  era: 2000s
+  status: active
+  tag: Delphi's heir on the .NET VM — Java's great rival
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: c
+  name: C
+  path: modules/notions/c.md
+  era: 1970s
+  status: active
+  tag: the lingua franca of systems programming since 1972
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: cairo
+  name: Cairo
+  path: modules/notions/cairo.md
+  era: 2020s
+  status: active
+  tag: programs that prove themselves (StarkWare, 2020)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: caml
+  name: Caml
+  path: modules/notions/caml.md
+  era: 1980s
+  status: historical
+  tag: the French ML that became OCaml
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: carbon
+  name: Carbon
+  path: modules/notions/carbon.md
+  era: 2020s
+  status: maintained
+  tag: the experimental C++ migration path (Google, 2022)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: ceylon
+  name: Ceylon
+  path: modules/notions/ceylon.md
+  era: 2010s
+  status: discontinued
+  tag: Java re-imagined with elegance — and retired too soon
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: cfml
+  name: CFML (ColdFusion Markup Language)
+  path: modules/notions/cfml.md
+  era: 1990s
+  status: maintained
+  tag: web programming in HTML-shaped tags (1995)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: chapel
+  name: Chapel
+  path: modules/notions/chapel.md
+  era: 2000s
+  status: maintained
+  tag: parallelism as a first-class word in the language (Cray, 2009)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: chef
+  name: Chef
+  path: modules/notions/chef.md
+  era: 2000s
+  status: esoteric
+  tag: programs that could be cooked (2002)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: chisel
+  name: Chisel
+  path: modules/notions/chisel.md
+  era: 2010s
+  status: active
+  tag: chips as Scala generators — the RISC-V foundry language
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: clarity
+  name: Clarity
+  path: modules/notions/clarity.md
+  era: 2010s
+  status: active
+  tag: decidable, interpreted, Lisp-shaped contracts on Bitcoin
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: clean
+  name: Clean
+  path: modules/notions/clean.md
+  era: 1980s
+  status: maintained
+  tag: pure functional plus uniqueness types (Nijmegen, 1987)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: clojure
+  name: Clojure
+  path: modules/notions/clojure.md
+  era: 2000s
+  status: active
+  tag: the Lisp that abolished mutable state (2007)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: clu
+  name: CLU
+  path: modules/notions/clu.md
+  era: 1970s
+  status: historical
+  tag: abstract data types, iterators and generics invented here (MIT, 1974)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: cobol
+  name: COBOL
+  path: modules/notions/cobol.md
+  era: 1950s
+  status: active
+  tag: the business mainframe backbone since 1959
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: coffeescript
+  name: CoffeeScript
+  path: modules/notions/coffeescript.md
+  era: 2000s
+  status: dormant
+  tag: the cleanup that became JavaScript — ES6's ghostwriter
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: common-lisp
+  name: Common Lisp
+  path: modules/notions/common-lisp.md
+  era: 1980s
+  status: active
+  tag: the ANSI-unified Lisp with CLOS and unmatched macros
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: coq
+  name: Coq
+  path: modules/notions/coq.md
+  era: 1980s
+  status: active
+  tag: proofs as programs — the French school of verified math (1989)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: cpl
+  name: CPL
+  path: modules/notions/cpl.md
+  era: 1960s
+  status: historical
+  tag: the over-ambitious Algol that shrank into the C lineage
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: cpp
+  name: C++
+  path: modules/notions/cpp.md
+  era: 1980s
+  status: active
+  tag: C with Simula's classes — the giant of performance software
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: crystal
+  name: Crystal
+  path: modules/notions/crystal.md
+  era: 2010s
+  status: maintained
+  tag: Ruby's syntax at native speed (Argentina, 2014)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: css
+  name: CSS
+  path: modules/notions/css.md
+  era: 1990s
+  status: active
+  tag: declarative styling — the skin of the web (1996)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: cuda
+  name: CUDA C/C++
+  path: modules/notions/cuda.md
+  era: 2000s
+  status: active
+  tag: the GPU dialect that carries deep learning (2007)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: cypher
+  name: Cypher
+  path: modules/notions/cypher.md
+  era: 2010s
+  status: active
+  tag: queries that look like the graph they seek (2010)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: d
+  name: D
+  path: modules/notions/d.md
+  era: 2000s
+  status: maintained
+  tag: C++ rethought from a blank page (2001)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: dart
+  name: Dart
+  path: modules/notions/dart.md
+  era: 2010s
+  status: active
+  tag: the V8 team's language that found its calling in Flutter
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: datalog
+  name: Datalog
+  path: modules/notions/datalog.md
+  era: 1970s
+  status: active
+  tag: logic queries that always terminate — the quiet renaissance
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: dbase
+  name: dBASE
+  path: modules/notions/dbase.md
+  era: 1970s
+  status: maintained
+  tag: the microcomputer database language that became the xBase world
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: dc
+  name: dc
+  path: modules/notions/dc.md
+  era: 1960s
+  status: maintained
+  tag: the oldest Unix language still alive — RPN forever
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: delphi
+  name: Delphi / Object Pascal
+  path: modules/notions/delphi.md
+  era: 1990s
+  status: active
+  tag: native-code RAD — Turbo Pascal grows up (1995)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: dockerfile
+  name: Dockerfile
+  path: modules/notions/dockerfile.md
+  era: 2010s
+  status: active
+  tag: the recipe language of containers (2013)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: dylan
+  name: Dylan
+  path: modules/notions/dylan.md
+  era: 1990s
+  status: dormant
+  tag: Lisp with algebraic clothes — Apple's ATG experiment
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: eiffel
+  name: Eiffel
+  path: modules/notions/eiffel.md
+  era: 1980s
+  status: active
+  tag: design by contract, made executable (Meyer, 1986)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: elixir
+  name: Elixir
+  path: modules/notions/elixir.md
+  era: 2010s
+  status: active
+  tag: Ruby's face on Erlang's body (Brazil, 2011)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: elm
+  name: Elm
+  path: modules/notions/elm.md
+  era: 2010s
+  status: active
+  tag: pure functional web UI with no runtime exceptions (2012)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: emacs-lisp
+  name: Emacs Lisp
+  path: modules/notions/emacs-lisp.md
+  era: 1980s
+  status: active
+  tag: the Lisp that lives inside millions of editors
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: erlang
+  name: Erlang
+  path: modules/notions/erlang.md
+  era: 1980s
+  status: active
+  tag: nine-nines concurrency from the telecom world (BEAM, 1986)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: f-sharp
+  name: F#
+  path: modules/notions/f-sharp.md
+  era: 2000s
+  status: active
+  tag: functional-first .NET — the donor of async/await
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: fish
+  name: Fish (friendly interactive shell)
+  path: modules/notions/fish.md
+  era: 2000s
+  status: active
+  tag: the shell that broke POSIX to be human (2005)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: flow-matic
+  name: FLOW-MATIC
+  path: modules/notions/flow-matic.md
+  era: 1950s
+  status: historical
+  tag: Grace Hopper's English-like forerunner of COBOL
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: forth
+  name: Forth
+  path: modules/notions/forth.md
+  era: 1970s
+  status: active
+  tag: the minimalist stack language that flew to space
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: fortran
+  name: Fortran
+  path: modules/notions/fortran.md
+  era: 1950s
+  status: active
+  tag: the first successful high-level language (1957), still the HPC workhorse
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: fortress
+  name: Fortress
+  path: modules/notions/fortress.md
+  era: 2000s
+  status: discontinued
+  tag: Guy Steele's mathematical HPC moonshot
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: gdscript
+  name: GDScript
+  path: modules/notions/gdscript.md
+  era: 2010s
+  status: active
+  tag: Godot's built-in tongue — the indie exodus language
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: gleam
+  name: Gleam
+  path: modules/notions/gleam.md
+  era: 2010s
+  status: active
+  tag: static types on Erlang's legendary VM (1.0 in 2024)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: glsl
+  name: GLSL
+  path: modules/notions/glsl.md
+  era: 2000s
+  status: active
+  tag: the vector-typed C that paints every game's pixels
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: gml
+  name: GameMaker Language (GML)
+  path: modules/notions/gml.md
+  era: 1990s
+  status: active
+  tag: the on-ramp language of the indie game renaissance
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: go
+  name: Go
+  path: modules/notions/go.md
+  era: 2000s
+  status: active
+  tag: Unix philosophy reborn for the cloud — goroutines and one static binary
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: gpss
+  name: GPSS
+  path: modules/notions/gpss.md
+  era: 1960s
+  status: maintained
+  tag: the original queuing-simulation block language
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: graphql
+  name: GraphQL
+  path: modules/notions/graphql.md
+  era: 2010s
+  status: active
+  tag: queries shaped like the data you want (2015)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: groovy
+  name: Groovy
+  path: modules/notions/groovy.md
+  era: 2000s
+  status: active
+  tag: the JVM scripting language that became DevOps' glue
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: hack
+  name: Hack
+  path: modules/notions/hack.md
+  era: 2010s
+  status: active
+  tag: PHP typed in flight — Meta's retrofit (2014)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: hare
+  name: Hare
+  path: modules/notions/hare.md
+  era: 2020s
+  status: maintained
+  tag: minimalism as a 50-year promise (2022)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: haskell
+  name: Haskell
+  path: modules/notions/haskell.md
+  era: 1990s
+  status: active
+  tag: purity, laziness and monads — the type-system trendsetter
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: haxe
+  name: Haxe
+  path: modules/notions/haxe.md
+  era: 2000s
+  status: active
+  tag: write once, transpile everywhere (Bordeaux, 2005)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: hcl
+  name: HCL
+  path: modules/notions/hcl.md
+  era: 2010s
+  status: active
+  tag: infrastructure as declarative code — the Terraform tongue
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: html
+  name: HTML
+  path: modules/notions/html.md
+  era: 1990s
+  status: active
+  tag: the document language that became the world's app shell
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: hy
+  name: Hy
+  path: modules/notions/hy.md
+  era: 2010s
+  status: maintained
+  tag: Lisp on the Python runtime (2013)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: hypertalk
+  name: HyperTalk
+  path: modules/notions/hypertalk.md
+  era: 1980s
+  status: discontinued
+  tag: English-flavored scripting for everyone — the pre-web HyperCard
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: icon
+  name: Icon
+  path: modules/notions/icon.md
+  era: 1970s
+  status: dormant
+  tag: goal-directed string processing, generators before they were cool
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: idris
+  name: Idris
+  path: modules/notions/idris.md
+  era: 2000s
+  status: maintained
+  tag: dependent types for everyday programs (2007)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: intercal
+  name: INTERCAL
+  path: modules/notions/intercal.md
+  era: 1970s
+  status: esoteric
+  tag: the original parody language that founded esolang culture
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: io
+  name: Io
+  path: modules/notions/io.md
+  era: 2000s
+  status: dormant
+  tag: Smalltalk distilled to messages only (2002)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: isabelle
+  name: Isabelle
+  path: modules/notions/isabelle.md
+  era: 1980s
+  status: active
+  tag: textbook-style proofs (Isar) and the verified seL4 kernel
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: j
+  name: J
+  path: modules/notions/j.md
+  era: 1990s
+  status: maintained
+  tag: APL reborn in ASCII, with tacit programming (1990)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: java
+  name: Java
+  path: modules/notions/java.md
+  era: 1990s
+  status: active
+  tag: the JVM bet that won enterprise computing (1995)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: javascript
+  name: JavaScript
+  path: modules/notions/javascript.md
+  era: 1990s
+  status: active
+  tag: ten days of design, thirty years of world domination
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: jovial
+  name: JOVIAL
+  path: modules/notions/jovial.md
+  era: 1950s
+  status: historical
+  tag: the US Air Force's Algol that flew in radars for decades
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: jq
+  name: jq
+  path: modules/notions/jq.md
+  era: 2010s
+  status: active
+  tag: the sed of JSON — functional filters in a pipe (2012)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: json
+  name: JSON
+  path: modules/notions/json.md
+  era: 2000s
+  status: active
+  tag: the data dialect of every API (2001)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: jsx
+  name: JSX
+  path: modules/notions/jsx.md
+  era: 2010s
+  status: active
+  tag: markup inside JavaScript — the UI notation wars' winner (2014)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: julia
+  name: Julia
+  path: modules/notions/julia.md
+  era: 2010s
+  status: active
+  tag: walk like Python, run like Fortran (MIT, 2012)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: kotlin
+  name: Kotlin
+  path: modules/notions/kotlin.md
+  era: 2010s
+  status: active
+  tag: Java's pragmatic successor on Android (2011)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: ksh
+  name: Korn Shell (ksh)
+  path: modules/notions/ksh.md
+  era: 1980s
+  status: active
+  tag: the shell that POSIX canonized
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: labview-g
+  name: LabVIEW G
+  path: modules/notions/labview-g.md
+  era: 1980s
+  status: active
+  tag: wires, not text — the dataflow language of laboratories
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: latex
+  name: LaTeX
+  path: modules/notions/latex.md
+  era: 1980s
+  status: active
+  tag: the language scientific papers are written in
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: lean
+  name: Lean
+  path: modules/notions/lean.md
+  era: 2010s
+  status: active
+  tag: the fast proof assistant where modern math digitizes (2013)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: lisp
+  name: Lisp
+  path: modules/notions/lisp.md
+  era: 1950s
+  status: active
+  tag: the great laboratory of language ideas since 1958
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: llvm-ir
+  name: LLVM IR
+  path: modules/notions/llvm-ir.md
+  era: 2000s
+  status: active
+  tag: the SSA dialect every modern compiler speaks underneath
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: logo
+  name: Logo
+  path: modules/notions/logo.md
+  era: 1960s
+  status: maintained
+  tag: the turtle that taught the world's children
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: lolcode
+  name: LOLCODE
+  path: modules/notions/lolcode.md
+  era: 2000s
+  status: esoteric
+  tag: the meme that became a grammar (2007)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: lua
+  name: Lua
+  path: modules/notions/lua.md
+  era: 1990s
+  status: active
+  tag: the tiny language hidden inside games and databases (Brazil, 1993)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: make
+  name: Make
+  path: modules/notions/make.md
+  era: 1970s
+  status: active
+  tag: the original build graph DSL (1977)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: malbolge
+  name: Malbolge
+  path: modules/notions/malbolge.md
+  era: 1990s
+  status: esoteric
+  tag: the language from the eighth circle — programs found by machine search
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: maple
+  name: Maple
+  path: modules/notions/maple.md
+  era: 1980s
+  status: active
+  tag: Waterloo's tiny-kernel CAS, teaching calculus worldwide
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: markdown
+  name: Markdown
+  path: modules/notions/markdown.md
+  era: 2000s
+  status: active
+  tag: the markup everyone writes without knowing it's a language
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: matlab
+  name: MATLAB
+  path: modules/notions/matlab.md
+  era: 1980s
+  status: active
+  tag: the engineer's matrix laboratory — arrays as the mother tongue
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: max-msp
+  name: Max / MSP
+  path: modules/notions/max-msp.md
+  era: 1980s
+  status: active
+  tag: programming music by drawing it (IRCAM, 1986)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: maxima
+  name: Macsyma / Maxima
+  path: modules/notions/maxima.md
+  era: 1960s
+  status: maintained
+  tag: the MIT computer-algebra classic, alive as Maxima
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: miranda
+  name: Miranda
+  path: modules/notions/miranda.md
+  era: 1980s
+  status: historical
+  tag: the proprietary lazy FP language that provoked Haskell
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: ml
+  name: ML
+  path: modules/notions/ml.md
+  era: 1970s
+  status: historical
+  tag: type inference was invented here (Edinburgh, 1973)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: modula-2
+  name: Modula-2
+  path: modules/notions/modula-2.md
+  era: 1970s
+  status: maintained
+  tag: 'Pascal grows up: modules and clean separate compilation'
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: mojo
+  name: Mojo
+  path: modules/notions/mojo.md
+  era: 2020s
+  status: active
+  tag: Chris Lattner's bet on one language for all of AI (2023)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: move
+  name: Move
+  path: modules/notions/move.md
+  era: 2010s
+  status: active
+  tag: ownership types for digital assets (2019)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: mumps
+  name: MUMPS / M
+  path: modules/notions/mumps.md
+  era: 1960s
+  status: active
+  tag: the hospital language with a built-in database
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: nim
+  name: Nim
+  path: modules/notions/nim.md
+  era: 2000s
+  status: active
+  tag: Python syntax, Lisp macros, C output (2008)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: nix
+  name: Nix (language)
+  path: modules/notions/nix.md
+  era: 2000s
+  status: active
+  tag: the pure functional language that describes whole systems
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: oberon
+  name: Oberon
+  path: modules/notions/oberon.md
+  era: 1980s
+  status: dormant
+  tag: the language that ships with its own operating system
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: objective-c
+  name: Objective-C
+  path: modules/notions/objective-c.md
+  era: 1980s
+  status: dormant
+  tag: Smalltalk messages on a C skeleton — the language of early iPhone apps
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: ocaml
+  name: OCaml
+  path: modules/notions/ocaml.md
+  era: 1990s
+  status: active
+  tag: the industrial-strength ML from France (1996)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: occam
+  name: occam
+  path: modules/notions/occam.md
+  era: 1980s
+  status: dormant
+  tag: CSP made executable — Go's philosophical grandparent
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: octave
+  name: Octave
+  path: modules/notions/octave.md
+  era: 1990s
+  status: active
+  tag: the free MATLAB — GNU's numerical dialect
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: odin
+  name: Odin
+  path: modules/notions/odin.md
+  era: 2010s
+  status: maintained
+  tag: data-oriented simplicity for the post-C generation
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: openqasm
+  name: OpenQASM
+  path: modules/notions/openqasm.md
+  era: 2010s
+  status: active
+  tag: the assembly of quantum circuits (IBM, 2017)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: pascal
+  name: Pascal
+  path: modules/notions/pascal.md
+  era: 1970s
+  status: maintained
+  tag: the structured-programming teaching classic
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: perl
+  name: Perl
+  path: modules/notions/perl.md
+  era: 1980s
+  status: active
+  tag: the duct tape of the early web — regex-native scripting
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: php
+  name: PHP
+  path: modules/notions/php.md
+  era: 1990s
+  status: active
+  tag: the server-side language that quietly powers the web's long tail
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: piet
+  name: Piet
+  path: modules/notions/piet.md
+  era: 2000s
+  status: esoteric
+  tag: programs as Mondrian paintings — code you hang on a wall
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: pkl
+  name: Pkl
+  path: modules/notions/pkl.md
+  era: 2020s
+  status: active
+  tag: typed configuration from Apple (2024)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: pl-i
+  name: PL/I
+  path: modules/notions/pl-i.md
+  era: 1960s
+  status: maintained
+  tag: the kitchen-sink language of the mainframe age
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: pl-sql
+  name: PL/SQL
+  path: modules/notions/pl-sql.md
+  era: 1990s
+  status: active
+  tag: Oracle's in-database procedural SQL
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: plankalkul
+  name: Plankalkül
+  path: modules/notions/plankalkul.md
+  era: pre-1950
+  status: historical
+  tag: the very first high-level language design (1945)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: plantuml
+  name: PlantUML
+  path: modules/notions/plantuml.md
+  era: 2000s
+  status: active
+  tag: diagrams as text — UML in version control
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: postscript
+  name: PostScript
+  path: modules/notions/postscript.md
+  era: 1980s
+  status: dormant
+  tag: the stack language that ran inside every laser printer
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: powershell
+  name: PowerShell
+  path: modules/notions/powershell.md
+  era: 2000s
+  status: active
+  tag: the shell where the pipeline carries objects, not text
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: processing
+  name: Processing
+  path: modules/notions/processing.md
+  era: 2000s
+  status: active
+  tag: Java turned into an artist's sketchbook
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: prolog
+  name: Prolog
+  path: modules/notions/prolog.md
+  era: 1970s
+  status: active
+  tag: programming in logic — the declarative counter-tradition (Marseille, 1972)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: promql
+  name: PromQL
+  path: modules/notions/promql.md
+  era: 2010s
+  status: active
+  tag: the vector algebra of monitoring and alerts
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: protobuf
+  name: Protocol Buffers
+  path: modules/notions/protobuf.md
+  era: 2000s
+  status: active
+  tag: the IDL behind gRPC and Google's data (2008)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: pure-data
+  name: Pure Data
+  path: modules/notions/pure-data.md
+  era: 1990s
+  status: active
+  tag: the free patch-cord language of electronic music
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: purescript
+  name: PureScript
+  path: modules/notions/purescript.md
+  era: 2010s
+  status: maintained
+  tag: strict Haskell for the browser (2013)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: python
+  name: Python
+  path: modules/notions/python.md
+  era: 1990s
+  status: active
+  tag: the readability-first language that became AI's mother tongue
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: q-sharp
+  name: Q#
+  path: modules/notions/q-sharp.md
+  era: 2010s
+  status: maintained
+  tag: programming qubits with C#-flavored control (2017)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: r
+  name: R
+  path: modules/notions/r.md
+  era: 1990s
+  status: active
+  tag: the language statisticians think in (New Zealand, 1993)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: racket
+  name: Racket
+  path: modules/notions/racket.md
+  era: 2010s
+  status: active
+  tag: the language for making languages (2010)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: raku
+  name: Raku
+  path: modules/notions/raku.md
+  era: 2010s
+  status: maintained
+  tag: Perl's long-gestated sibling (2015)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: rebol
+  name: Rebol
+  path: modules/notions/rebol.md
+  era: 1990s
+  status: dormant
+  tag: the Amiga architect's dialect-based language
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: refal
+  name: Refal
+  path: modules/notions/refal.md
+  era: 1960s
+  status: dormant
+  tag: Soviet functional term-rewriting (1966)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: regex
+  name: Regular Expressions
+  path: modules/notions/regex.md
+  era: 1960s
+  status: active
+  tag: the sixty-year-old pattern mini-language inside every tool
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: restructured-text
+  name: reStructuredText (reST)
+  path: modules/notions/restructured-text.md
+  era: 2000s
+  status: active
+  tag: the documentation markup behind Python's docs (2002)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: rexx
+  name: REXX
+  path: modules/notions/rexx.md
+  era: 1980s
+  status: maintained
+  tag: the mainframe's friendly scripting language
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: rockstar
+  name: Rockstar
+  path: modules/notions/rockstar.md
+  era: 2010s
+  status: esoteric
+  tag: programs as 80s power ballads (2018)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: rpg
+  name: RPG
+  path: modules/notions/rpg.md
+  era: 1960s
+  status: active
+  tag: still running inside thousands of AS/400 systems
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: ruby
+  name: Ruby
+  path: modules/notions/ruby.md
+  era: 1990s
+  status: active
+  tag: programmer happiness as a design goal — then Rails happened
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: rust
+  name: Rust
+  path: modules/notions/rust.md
+  era: 2010s
+  status: active
+  tag: memory safety without GC — the ownership revolution (2015)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: s
+  name: S
+  path: modules/notions/s.md
+  era: 1970s
+  status: historical
+  tag: the Bell Labs statistical language that became R
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: sas
+  name: SAS
+  path: modules/notions/sas.md
+  era: 1970s
+  status: active
+  tag: the statistical language of clinical trials and regulators
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: sass
+  name: Sass
+  path: modules/notions/sass.md
+  era: 2000s
+  status: active
+  tag: the preprocessor that taught CSS variables (2006)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: scala
+  name: Scala
+  path: modules/notions/scala.md
+  era: 2000s
+  status: active
+  tag: OO and FP unified on the JVM — the language of Spark
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: scheme
+  name: Scheme
+  path: modules/notions/scheme.md
+  era: 1970s
+  status: active
+  tag: the minimalist Lisp that cleaned up scope (MIT, 1975)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: scratch
+  name: Scratch
+  path: modules/notions/scratch.md
+  era: 2000s
+  status: active
+  tag: the first language of the world's children (MIT, 2003)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: sed
+  name: sed
+  path: modules/notions/sed.md
+  era: 1970s
+  status: active
+  tag: the ed-derived stream editor language of Unix pipelines
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: self
+  name: Self
+  path: modules/notions/self.md
+  era: 1980s
+  status: dormant
+  tag: no classes, world-class JIT — JavaScript's other parent (1987)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: setl
+  name: SETL
+  path: modules/notions/setl.md
+  era: 1960s
+  status: dormant
+  tag: sets as first-class citizens, twenty years before Python
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: sh
+  name: Bourne Shell (sh)
+  path: modules/notions/sh.md
+  era: 1970s
+  status: active
+  tag: the Unix command language — composability as a culture
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: shakespeare
+  name: Shakespeare Programming Language
+  path: modules/notions/shakespeare.md
+  era: 2000s
+  status: esoteric
+  tag: programs as Elizabethan drama (2001)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: short-code
+  name: Short Code
+  path: modules/notions/short-code.md
+  era: pre-1950
+  status: historical
+  tag: first algebraic language to run on commercial machines (1949)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: simula
+  name: Simula
+  path: modules/notions/simula.md
+  era: 1960s
+  status: historical
+  tag: object orientation was born here (Simula 67)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: smalltalk
+  name: Smalltalk
+  path: modules/notions/smalltalk.md
+  era: 1970s
+  status: active
+  tag: everything is an object, everything is live (PARC, 1972)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: snobol
+  name: SNOBOL
+  path: modules/notions/snobol.md
+  era: 1960s
+  status: dormant
+  tag: the pattern-matching power tool of the 60s
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: solidity
+  name: Solidity
+  path: modules/notions/solidity.md
+  era: 2010s
+  status: active
+  tag: Ethereum's contract language — billions moved, lessons learned (2014)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: spark
+  name: SPARK
+  path: modules/notions/spark.md
+  era: 1980s
+  status: active
+  tag: Ada subset strong enough to prove — avionics' certified tongue
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: sparql
+  name: SPARQL
+  path: modules/notions/sparql.md
+  era: 2000s
+  status: active
+  tag: querying knowledge graphs in triple patterns (2008)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: sql
+  name: SQL
+  path: modules/notions/sql.md
+  era: 1970s
+  status: active
+  tag: the declarative query language that runs the world's data
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: standard-ml
+  name: Standard ML
+  path: modules/notions/standard-ml.md
+  era: 1990s
+  status: maintained
+  tag: the ML with a complete formal definition (1990)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: starlark
+  name: Starlark
+  path: modules/notions/starlark.md
+  era: 2010s
+  status: active
+  tag: the deterministic Python dialect of Bazel builds
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: stata
+  name: Stata
+  path: modules/notions/stata.md
+  era: 1980s
+  status: active
+  tag: the .do-file language of economics papers
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: swift
+  name: Swift
+  path: modules/notions/swift.md
+  era: 2010s
+  status: active
+  tag: Objective-C's modern successor — protocols over classes (2014)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: systemverilog
+  name: SystemVerilog
+  path: modules/notions/systemverilog.md
+  era: 2000s
+  status: active
+  tag: the chip industry's design-and-verification monolith (2003)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: t-sql
+  name: Transact-SQL (T-SQL)
+  path: modules/notions/t-sql.md
+  era: 1980s
+  status: active
+  tag: the SQL Server dialect where business logic hides
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: tcl
+  name: Tcl
+  path: modules/notions/tcl.md
+  era: 1980s
+  status: active
+  tag: the embeddable scripting language that wired EDA tools
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: tex
+  name: TeX
+  path: modules/notions/tex.md
+  era: 1970s
+  status: active
+  tag: the typesetting language that fixed mathematics on paper
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: tla-plus
+  name: TLA+
+  path: modules/notions/tla-plus.md
+  era: 1990s
+  status: active
+  tag: Leslie Lamport's language for specifying before building (1999)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: toml
+  name: TOML
+  path: modules/notions/toml.md
+  era: 2010s
+  status: active
+  tag: the 'boring by design' config format of Rust and Python
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: triton
+  name: Triton
+  path: modules/notions/triton.md
+  era: 2010s
+  status: active
+  tag: GPU kernels written in Python-flavored blocks (2019)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: turing
+  name: Turing
+  path: modules/notions/turing.md
+  era: 1980s
+  status: dormant
+  tag: Canada's teaching language, named for the founder
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: typescript
+  name: TypeScript
+  path: modules/notions/typescript.md
+  era: 2010s
+  status: active
+  tag: JavaScript wearing a type system — and conquering the web (2012)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: typst
+  name: Typst
+  path: modules/notions/typst.md
+  era: 2020s
+  status: active
+  tag: instant-compile typesetting for the LaTeX-weary (2023)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: uml
+  name: UML
+  path: modules/notions/uml.md
+  era: 1990s
+  status: maintained
+  tag: the diagram language of software design (1997)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: v
+  name: V
+  path: modules/notions/v.md
+  era: 2010s
+  status: maintained
+  tag: the minimalist compile-to-C challenger (2019)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: vala
+  name: Vala
+  path: modules/notions/vala.md
+  era: 2000s
+  status: maintained
+  tag: C# syntax in, fast GObject C out
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: vbscript
+  name: VBScript
+  path: modules/notions/vbscript.md
+  era: 1990s
+  status: discontinued
+  tag: the Windows scripting Basic — beloved by admins, loved by worms
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: verilog
+  name: Verilog
+  path: modules/notions/verilog.md
+  era: 1980s
+  status: active
+  tag: describing hardware in C-flavored syntax (1984)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: vhdl
+  name: VHDL
+  path: modules/notions/vhdl.md
+  era: 1980s
+  status: active
+  tag: the strict Ada of hardware description
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: visual-basic
+  name: Visual Basic
+  path: modules/notions/visual-basic.md
+  era: 1990s
+  status: discontinued
+  tag: drag, drop, code — RAD for the masses (1991)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: vyper
+  name: Vyper
+  path: modules/notions/vyper.md
+  era: 2010s
+  status: active
+  tag: the auditability-first contract language (2017)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: webassembly
+  name: WebAssembly (WAT/WASM)
+  path: modules/notions/webassembly.md
+  era: 2010s
+  status: active
+  tag: the universal sandboxed assembly (2017)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: wenyan
+  name: wenyan (文言)
+  path: modules/notions/wenyan.md
+  era: 2010s
+  status: active
+  tag: Classical Chinese as a real programming language (2019)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: whitespace
+  name: Whitespace
+  path: modules/notions/whitespace.md
+  era: 2000s
+  status: esoteric
+  tag: code you cannot see — only space, tab and newline (2003)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: wolfram-language
+  name: Wolfram Language (Mathematica)
+  path: modules/notions/wolfram-language.md
+  era: 1980s
+  status: active
+  tag: symbolic rewriting plus a built-in encyclopedia of everything
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: x10
+  name: X10
+  path: modules/notions/x10.md
+  era: 2000s
+  status: maintained
+  tag: async/finish and places — IBM's PGAS algebra (2004)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: xml
+  name: XML
+  path: modules/notions/xml.md
+  era: 1990s
+  status: active
+  tag: the angle-bracket envelope of enterprise data (1998)
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: xpath
+  name: XPath
+  path: modules/notions/xpath.md
+  era: 1990s
+  status: active
+  tag: the address language of XML trees
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: xquery
+  name: XQuery
+  path: modules/notions/xquery.md
+  era: 2000s
+  status: maintained
+  tag: SQL-shaped functional queries over XML trees
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: xslt
+  name: XSLT
+  path: modules/notions/xslt.md
+  era: 1990s
+  status: active
+  tag: functional programming smuggled in as stylesheets
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: yaml
+  name: YAML
+  path: modules/notions/yaml.md
+  era: 2000s
+  status: active
+  tag: the configuration language of cloud infrastructure
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: zig
+  name: Zig
+  path: modules/notions/zig.md
+  era: 2010s
+  status: active
+  tag: 'C re-thought: explicit allocators, comptime, perfect cross-compilation'
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'
+- slug: zsh
+  name: Zsh
+  path: modules/notions/zsh.md
+  era: 1990s
+  status: active
+  tag: the power-user's shell — now macOS default
+  updated: '2027-01-01'
+  valid-until: '2027-02-01'

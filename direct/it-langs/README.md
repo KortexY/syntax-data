@@ -4,9 +4,9 @@ Le corpus des langages de programmation : une fiche YAML par langage
 — 212 fiches à ce jour, le catalogue `_index.yaml` en tête. Né du
 brouillon de la première chaîne (2026-11-04), il est inséré à la main
 à `direct/it-langs/` : le savoir qui ne passe pas par la capture
-(`kortex-pipeline-direct.instruct.md`). La copie que l'agent pica lit
-vit au repo public du projet ; le corpus présent est la matière
-première des notions.
+(`kortex-pipeline-direct.instruct.md`). L'agent pica lit le corpus
+ici même — le dépôt public du projet ; il est la matière première des
+notions.
 
 ## Une fiche, une entrée — une notion par langage
 
